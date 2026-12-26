@@ -1,0 +1,151 @@
+{
+  "schema": "rkpulse.brand-manifest/2",
+  "platform": "RKPulse",
+  "business": "RK Pulse",
+  "owner": "MD. Khalilur Rahman Rubel",
+  "artist": "Rubel Khandokar",
+  "role": "Solo creator / lead",
+  "authority": "RKPulse Founder Control",
+  "generated_at": "2026-12-04T04:52:43.292642+00:00",
+  "naming": "rkp-{asset}[-{variant}]-{size}.{ext}",
+  "origin_statement": "Founder-supplied source images, cropped locally; per original package README, not independently verified. Source originals were removed from the working tree on 2026-12-04 and remain in git history.",
+  "color_palette": {
+    "pulse_orange": "#FF8A00",
+    "pulse_yellow": "#FFE500",
+    "pulse_cyan": "#00CBE8",
+    "pulse_blue": "#0879D8",
+    "metallic_teal": "#103640",
+    "pearl": "#F6F7FC",
+    "shell_shadow": "#64717C"
+  },
+  "dcterms": {
+    "creator": "Rubel Khandokar",
+    "rightsHolder": "MD. Khalilur Rahman Rubel",
+    "license": "RKPulse Proprietary Source License",
+    "rights": "Founder declaration of brand asset identity and integrity. Not proof of legal ownership, copyright registration or trademark registration with any authority.",
+    "provenance": "See origin_statement"
+  },
+  "registration_claims": [],
+  "certification_claims": [],
+  "compliance_status": "Not assessed",
+  "file_count": 22,
+  "files": [
+    {
+      "path": "png/rkp-app-icon-192.png",
+      "bytes": 11577,
+      "sha256": "52f1bdb9e2c9662d40c5abba97ec5e77467e319bf83a3c7601f361047806068d"
+    },
+    {
+      "path": "ico/rkp-favicon.ico",
+      "bytes": 27386,
+      "sha256": "849d1f2365887a00e719169e10c51f36e54d5ddbc668ad42331a7c4e2bc4c050"
+    },
+    {
+      "path": "jpg/rkp-cover-art-3000.jpg",
+      "bytes": 340379,
+      "sha256": "d89278c6943b7e25ac2c3a0c1b390f3857ab6301343f1856cb914dbe714f7a23"
+    },
+    {
+      "path": "jpg/rkp-lockup-horizontal-white-1478x540.jpg",
+      "bytes": 79150,
+      "sha256": "89f3a226c88548a4fceaace8a539f4995c8e5da25cc588339ff411db9552d17c"
+    },
+    {
+      "path": "jpg/rkp-lockup-stacked-white-1297x1124.jpg",
+      "bytes": 115517,
+      "sha256": "74d5459d16a0711e30bdd85cad8eeb4f89ceb41b7214b2c01d0e8a758ab859ca"
+    },
+    {
+      "path": "jpg/rkp-waveform-slate-2400x1436.jpg",
+      "bytes": 214277,
+      "sha256": "f7eb75e7668412e6a4ac294250c063d4135501e6f3c16756049c5b17d7aabacb"
+    },
+    {
+      "path": "metadata/rkp-color-tokens.css",
+      "bytes": 218,
+      "sha256": "49ac81d464ef736b98d9f798e98287d98853e0a3ec6dffbd0f205f1841e10581"
+    },
+    {
+      "path": "png/rkp-capsule-badge-980x974.png",
+      "bytes": 487041,
+      "sha256": "c55486d26feab800f5d9d17e9aaa663a30c0352fa27637dfafb9c74756bca7cc"
+    },
+    {
+      "path": "png/rkp-favicon-48.png",
+      "bytes": 1992,
+      "sha256": "6bbb7a4296bcbb7250e06eeee90da221f9a16e209bf123ea2be7b149136708aa"
+    },
+    {
+      "path": "png/rkp-waveform-color-2048.png",
+      "bytes": 274516,
+      "sha256": "4091bdfd2a2f2f6284e1d9840d85683994a2d40e46e32aa959644a7a5049d2d1"
+    },
+    {
+      "path": "png/rkp-waveform-color-512.png",
+      "bytes": 53646,
+      "sha256": "7601201caf7cbbe5004d9244bfb94963ea22ccbc9560f54bccd4108c4425f9a4"
+    },
+    {
+      "path": "png/rkp-waveform-horizontal-1024x612.png",
+      "bytes": 197558,
+      "sha256": "91f50145dbdf2d114f5df2dc770eb00ee097420b5302f47f1b9b79bad376374d"
+    },
+    {
+      "path": "png/rkp-waveform-dark-512.png",
+      "bytes": 34664,
+      "sha256": "e75692e3e36931ac9e49eae915cd983176a059d8bcdb69673f63971fda02d02a"
+    },
+    {
+      "path": "png/rkp-waveform-white-512.png",
+      "bytes": 23002,
+      "sha256": "15244c6fec77e985c373f6c5bdf32f5d1f5b378f9b8ee23157ef78296aa94178"
+    },
+    {
+      "path": "png/rkp-wordmark-dark-512.png",
+      "bytes": 59494,
+      "sha256": "10ddc87dc5a9fd1ac37d0767e7b3edc37c7eed3dcac1e6696908bad0494634cd"
+    },
+    {
+      "path": "png/rkp-wordmark-white-512.png",
+      "bytes": 32883,
+      "sha256": "fb65c4034cfe3209fa229159cd37ec2e6d3003ded47508237718a521697e02d0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 777,
+      "sha256": "3a5d69772906c271bbf64eda15a5d49e252f23a3683748654f3d6d6a2b5cef9d"
+    },
+    {
+      "path": "svg/rkp-favicon.svg",
+      "bytes": 45165,
+      "sha256": "0f6b45dc05ab6e14abb42dbba7e42e0d7251631cb3fb38da93e311c8d7e98fdb"
+    },
+    {
+      "path": "svg/rkp-waveform-mono.svg",
+      "bytes": 263810,
+      "sha256": "9a0e6ae17f1171680c8d1802f3c946c0f60c828e02000c593556d39c77e58093"
+    },
+    {
+      "path": "svg/rkp-wordmark-mono.svg",
+      "bytes": 162240,
+      "sha256": "89c1494281330bc9d516461844a048db6f7a6461787e0ee760169effb0e622a6"
+    },
+    {
+      "path": "webp/rkp-capsule-badge-980x974.webp",
+      "bytes": 303522,
+      "sha256": "6fec454305cdd3e3bd405ac010df78d671c343733b389cbd4263db088a84acbe"
+    },
+    {
+      "path": "webp/rkp-waveform-color-1284x768.webp",
+      "bytes": 182782,
+      "sha256": "a37dbf508ee01cc1b9f5f4bb5147a6a03a03bbef0081a7ecd9e4cb5a448e0819"
+    }
+  ],
+  "revision": 2,
+  "origin_scan": {
+    "date": "2026-12-04",
+    "marker_count": 8,
+    "marker_list": "held in the repository pre-commit hook",
+    "result": "no markers found; one base64 text coincidence in rkp-capsule-badge-embed.svg, decoded images checked clean"
+  }
+}
