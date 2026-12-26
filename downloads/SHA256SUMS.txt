@@ -1,0 +1,3 @@
+93c6f0a37a5f25b834480272ef165c4caeab68213fcc915cf8db583aeb7343a3  RKPulse-Fact-Sheet.pdf
+826473989360b4f31a79a1ed2c3d2ca91ae12a734873e7b85797a5f16311bac7  RKPulse-Press-Release-BN.pdf
+8ca053d8199fbfce874168a309581a55c4b3b6d3d5fa4c24c37e5b65102df157  RKPulse-Press-Release-EN.pdf

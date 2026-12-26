@@ -1,0 +1,6 @@
+*.zip
+*.ps1
+*.tmp
+_*
+Thumbs.db
+.DS_Store

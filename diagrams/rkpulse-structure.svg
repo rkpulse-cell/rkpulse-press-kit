@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Nirmala UI, Segoe UI, Arial, sans-serif">
+<rect width="1200" height="640" fill="#0f172a"/>
+<text x="600" y="50" fill="#e2e8f0" font-size="28" text-anchor="middle">RKPulse structure / আরকে পালসের কাঠামো</text>
+<g fill="#1e293b" stroke="#38bdf8" stroke-width="2">
+<rect x="60" y="100" width="320" height="110" rx="12"/><rect x="440" y="100" width="320" height="110" rx="12"/><rect x="820" y="100" width="320" height="110" rx="12"/>
+<rect x="200" y="300" width="360" height="110" rx="12"/><rect x="640" y="300" width="360" height="110" rx="12"/>
+<rect x="400" y="500" width="400" height="90" rx="12" stroke="#f59e0b"/>
+</g>
+<g fill="#e2e8f0" font-size="20" text-anchor="middle">
+<text x="220" y="145">Public site and artist page</text><text x="220" y="180">পাবলিক সাইট ও শিল্পী-সাইট</text>
+<text x="600" y="145">Fan portal</text><text x="600" y="180">ফ্যান পোর্টাল</text>
+<text x="980" y="145">Founder dashboard (login)</text><text x="980" y="180">প্রতিষ্ঠাতা ড্যাশবোর্ড (লগইন)</text>
+<text x="380" y="345">Backend API (FastAPI, Render)</text><text x="380" y="380">ব্যাকএন্ড API</text>
+<text x="820" y="345">Auth and database (Supabase)</text><text x="820" y="380">অথেনটিকেশন ও ডাটাবেস</text>
+<text x="600" y="540">Source code: private repository</text><text x="600" y="570">সোর্স কোড: ব্যক্তিগত রিপোজিটরি</text>
+</g>
+<g stroke="#38bdf8" stroke-width="2"><line x1="220" y1="210" x2="380" y2="300"/><line x1="600" y1="210" x2="420" y2="300"/><line x1="980" y1="210" x2="520" y2="300"/><line x1="560" y1="355" x2="640" y2="355"/></g>
+<text x="600" y="625" fill="#94a3b8" font-size="15" text-anchor="middle">Web apps run on Vercel. Third-party managed services; not owners or distributors of the work. Founder-run point-in-time description, not an audit.</text>
+</svg>
