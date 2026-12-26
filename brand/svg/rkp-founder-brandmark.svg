@@ -1,0 +1,24 @@
+<!-- RKPULSE FOUNDER BRANDMARK (rkp-founder-brandmark.svg)
+     Owner:    MD. Khalilur Rahman Rubel (Solo Creator Lead)
+     Platform: RKPulse | Business: RK Pulse | Artist: Rubel Khandokar
+     License:  Proprietary. All rights reserved. (c) 2026 Rubel Khandokar
+     Standard: RKPULSE CANONICAL - 2026 Solo Creator Musical Technology Standard
+     Seal:     seal-note, rkpulse.player-seal/2 riti (ui-engine asset;
+               rkp_seal_assets.py scope er Baire - hash niche dekhun)
+     Format:   SVG 1.1, UTF-8 no BOM, LF, ASCII-safe
+     Verify:   Get-FileHash -Algorithm SHA256 .\rkp-founder-brandmark.svg
+     Usage:    inline SVG (var/currentColor kaj korbe) baba <img src> dutoi;
+               no width/height = container anujayi scale (multi-screen safe)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="RKPulse Founder brandmark">
+  <title>RKPulse Founder</title>
+  <style>
+    .rkp-plate{fill:var(--rkp-brandmark-plate,#eef3f9)}
+    .rkp-wave{fill:none;stroke:var(--rk-gold,#ffb700);stroke-width:30;stroke-linecap:round;stroke-linejoin:round;animation:rkpGlow 3.2s ease-in-out infinite}
+    @keyframes rkpGlow{50%{opacity:.82}}
+    @media (prefers-color-scheme:dark){.rkp-plate{fill:#10151f}.rkp-wave{stroke:#FFB347}}
+    @media (prefers-reduced-motion:reduce){.rkp-wave{animation:none}}
+  </style>
+  <rect class="rkp-plate" x="30" y="30" width="340" height="340" rx="85"/>
+  <path class="rkp-wave" d="M68 230 L148 230 L174 196 L200 128 L226 272 L252 212 L276 230 L332 230"/>
+</svg>

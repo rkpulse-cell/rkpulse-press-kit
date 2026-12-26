@@ -1,0 +1,16 @@
+﻿RKPulse LIVE REPORT - 2026-12-26 19:30 +06:00 (Asia/Dhaka)
+
+Name       HTTP Seconds  FinalURL                                                   
+----       ---- -------  --------                                                   
+Landing    200  0.250979 https://rkpulse-landing.vercel.app/                        
+Fan portal 200  1.844035 https://rkpulse-fan-dashboard.vercel.app/dashboard/overview
+Founder    200  0.833345 https://rkpulse-founder-dashboard.vercel.app/login         
+API health 200  0.153302 https://rkpulse-api-hnug.onrender.com/health               
+OpenAPI    200  0.127781 https://rkpulse-api-hnug.onrender.com/openapi.json         
+
+
+
+Flags:
+ - Landing has no Content-Security-Policy header
+ - Render free tier: API cold start can take 20+ seconds on first request
+Scope: founder-run point-in-time check. Not an audit, certification, SLA or uptime guarantee.
